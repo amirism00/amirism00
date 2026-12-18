@@ -1,16 +1,13 @@
-## Hi there 👋
+# Amir Ismaiel
 
-<!--
-**amirism00/amirism00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in Physics of Complex Systems (international track), a joint programme of Politecnico di Torino and Sorbonne Université, in collaboration with SISSA, ICTP, Université Paris-Saclay and Université Paris Cité.
+BSc in Physical Engineering, Politecnico di Torino (110/110 cum laude). Thesis: Totally Asymmetric Simple Exclusion Process (TASEP) with local inhomogeneity.
 
-Here are some ideas to get you started:
+I'm interested in statistical mechanics and phase transitions, and in their applications to data science and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Teaching
+- Teaching Assistant, Mathematical Methods for Engineers (Feb–Jul 2026): exercise classes on probability theory, complex analysis, distributions, Fourier and Laplace transforms
+- Teaching Assistant, Physics II (Sep 2025–Jan 2026): lab assistant for electromagnetic field measurements
+
+## Contact
+- Email: amirismaiel00@gmail.com
