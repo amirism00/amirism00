@@ -11,4 +11,6 @@ I'm interested in statistical mechanics and phase transitions, and in their appl
 
 ## Contact
 - Email: [amirismaiel00@gmail.com](mailto:amirismaiel00@gmail.com)
-- [More detailed CV](https://github.com/amirism00/CV/blob/main/CV_Ismaiel.pdf)l.com
+
+## CV
+- [More detailed CV](https://github.com/amirism00/CV/blob/main/CV_Ismaiel.pdf)
