@@ -10,4 +10,5 @@ I'm interested in statistical mechanics and phase transitions, and in their appl
 - Teaching Assistant, Physics II (Sep 2025–Jan 2026): lab assistant for electromagnetic field measurements
 
 ## Contact
-- Email: amirismaiel00@gmail.com
+- Email: [amirismaiel00@gmail.com](mailto:amirismaiel00@gmail.com)
+- [More detailed CV](https://github.com/amirism00/CV/blob/main/CV_Ismaiel.pdf)l.com
